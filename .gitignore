@@ -1,0 +1,75 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon must end with two \r
+Icon
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Test files and temporary data
+*.tmp
+*.temp
+*_test_*
+performance_results_*.txt
+storage_performance_*.txt
+
+# Log files
+*.log
+*.out
+*.err
+
+# Backup files
+*_backup_*
+*.bak
+
+# Script test directories
+test_*
+perf_test_*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Documentation builds
+docs/_build/
+*.epub
+*.pdf
+
+# Local configuration files
+config.local
+settings.local
+
+# User-specific scripts
+local_*.sh
+user_*.sh
+
+# Mount test directories
+/Volumes/*/test_mount_*
+/tmp/mount_test_*
+
+# Performance test artifacts
+speedtest
+app_simulation_*.bin
+perf_test_*.tmp
